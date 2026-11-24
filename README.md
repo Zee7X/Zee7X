@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rizick-portfolio.vercel.app/">Portfolio</a>
+  <a href="https://zee.lumelo.my.id/">Portfolio</a>
   ·
   <a href="https://github.com/Zee7X">GitHub</a>
 </p>
