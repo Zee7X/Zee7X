@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/rizick-comic.svg" alt="Rizick // Systems Builder" width="100%" />
+  <img src="./assets/comic.svg" alt="Systems Builder" width="100%" />
 </p>
 
 <p align="center">
