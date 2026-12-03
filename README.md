@@ -48,16 +48,11 @@ sys_mode:  [FOCUS] // BUILD // ITERATE // IMPACT
 ### `> sys_log --stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zee7X&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&rank_icon=github" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zee7X&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Zee7X&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zee7X&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/ffffff/Zee7X" width="100%" alt="Contribution chart" />
 </p>
 
 ---
